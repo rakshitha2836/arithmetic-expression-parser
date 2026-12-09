@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: cfg-parser-lab
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
